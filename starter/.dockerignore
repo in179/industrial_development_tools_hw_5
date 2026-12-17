@@ -1,0 +1,12 @@
+*
+!Dockerfile
+!server.py
+!tools.py
+!schedule.json
+!requirements.txt
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.git/
+.DS_Store
